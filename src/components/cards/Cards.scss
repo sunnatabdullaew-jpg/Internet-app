@@ -1,0 +1,163 @@
+.cards-section {
+  width: min(1200px, calc(100% - 32px));
+  margin: 26px auto;
+  padding: 18px;
+  background: #f4f4f4;
+}
+
+.cards-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.cards-top h2 {
+  margin: 0;
+  font-size: 42px;
+  line-height: 1;
+  color: #141414;
+}
+
+.cards-arrows {
+  display: flex;
+  gap: 8px;
+}
+
+.cards-arrows button {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: #ececec;
+  color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.single-card h3 {
+  margin: 10px 0 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #1b1b1b;
+}
+
+.card-image {
+  background: #fff;
+  min-height: 190px;
+  position: relative;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-image img {
+  max-width: 140px;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.new-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #00bf63;
+  color: #fff;
+  font-size: 9px;
+  font-weight: 700;
+  border-radius: 3px;
+  padding: 2px 8px;
+}
+
+.card-actions {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.card-actions button {
+  width: 20px;
+  height: 20px;
+  border: 1px solid #ddd;
+  background: #fff;
+  color: #555;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  cursor: pointer;
+}
+
+.price-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.new-price {
+  color: #ef3f3f;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.stars {
+  width: 65px;
+  height: auto;
+  display: block;
+}
+
+.count {
+  color: #727272;
+  font-size: 12px;
+}
+
+.cards-more {
+  display: block;
+  margin: 28px auto 0;
+  border: none;
+  background: #16a3f7;
+  color: #fff;
+  border-radius: 7px;
+  font-size: 14px;
+  padding: 11px 28px;
+  cursor: pointer;
+}
+
+@media (max-width: 1080px) {
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cards-top h2 {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 600px) {
+  .cards-section {
+    padding: 14px;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cards-top h2 {
+    font-size: 28px;
+  }
+}
